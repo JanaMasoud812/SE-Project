@@ -7,7 +7,7 @@ public class fofo {
 	        int y = 8;
 
 	        System.out.println(x + y);
-	        System.out.println(x + 5);
+	        System.out.println(x + 10);
 
 	        
 		
